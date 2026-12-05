@@ -36,7 +36,8 @@ I'm **Adobe Commerce certified** and interested in practical ways **AI** can hel
 - Custom module development and platform extension
 - Solution architecture for B2C and B2B stores
 - Third-party integrations and data flows
-- Performance tuning, upgrades and code quality
+- Performance tuning with Redis, Varnish and OpenSearch
+- Hyvä and PWA Studio front ends, upgrades and code quality
 
 </td>
 <td width="50%" valign="top">
@@ -54,7 +55,7 @@ I'm **Adobe Commerce certified** and interested in practical ways **AI** can hel
 
 #### 🔌 Adobe App Builder
 - Out-of-process extensions that keep the core clean
-- Event-driven integrations with ERP, PIM, CRM and more
+- Event-driven integrations with Adobe I/O Events, REST and GraphQL
 - Serverless actions and API orchestration
 - Admin UI extensions
 
@@ -62,7 +63,7 @@ I'm **Adobe Commerce certified** and interested in practical ways **AI** can hel
 <td width="50%" valign="top">
 
 #### 🤖 AI in commerce
-- AI-assisted developer workflows and code review
+- AI-assisted development and code review with Claude, Copilot and Cursor
 - Catalog and content automation
 - Smarter, more personalised shopping experiences
 - Practical adoption over hype
@@ -89,12 +90,33 @@ I'm **Adobe Commerce certified** and interested in practical ways **AI** can hel
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
+**Front end & APIs**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Hyvä](https://img.shields.io/badge/Hyvä_Themes-0A1F44?style=flat-square)
+![PWA Studio](https://img.shields.io/badge/PWA_Studio-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=openapiinitiative&logoColor=white)
+
+**Infrastructure & performance**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Varnish](https://img.shields.io/badge/Varnish-0A2A4A?style=flat-square)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Adobe I/O Events](https://img.shields.io/badge/Adobe_I/O_Events-FA0F00?style=flat-square&logo=adobe&logoColor=white)
+
 **Data & tooling**<br>
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-<!-- Optional: add badges for other tools you use, e.g. GraphQL, Docker, Redis, OpenSearch, React, Adobe I/O -->
+**AI tools**<br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
 
 ---
 
