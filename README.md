@@ -47,6 +47,28 @@ Architecture decisions, code review and hands-on delivery. Helping teams ship wi
 
 ---
 
+## 🚀 Open Source
+
+#### 🛡️ [webhook-guard](https://github.com/rishikgiri/webhook-guard)
+Secure webhook signature verification for Node.js. Integrations are only as trustworthy as the events they accept, so this package verifies every incoming webhook before your code acts on it.
+
+[![npm](https://img.shields.io/npm/v/@rkgiri/webhook-guard?style=flat-square&color=CB3837&label=npm)](https://www.npmjs.com/package/@rkgiri/webhook-guard)
+[![CI](https://img.shields.io/github/actions/workflow/status/rishikgiri/webhook-guard/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/rishikgiri/webhook-guard/actions/workflows/ci.yml)
+[![Docs](https://img.shields.io/badge/docs-online-2563eb?style=flat-square)](https://webhook-guard.rishikeshkumar7301.workers.dev)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/rishikgiri/webhook-guard/blob/main/LICENSE)
+
+- 🔐 **Constant-time HMAC-SHA256** verification over the exact raw request bytes
+- ⏱️ **Replay protection** with signed timestamps and a tolerance window
+- 🔄 **Secret rotation**, hex or base64 signatures and `sha256=`-style prefixes
+- 📦 **Zero runtime dependencies**, TypeScript-first, ESM and CommonJS
+- ✅ **142 tests**, CI on Node 22 and 24, published to npm with provenance
+
+```sh
+npm install @rkgiri/webhook-guard
+```
+
+---
+
 <div align="center">
 
 ## 🛠️ Tech Stack
@@ -62,6 +84,7 @@ Architecture decisions, code review and hands-on delivery. Helping teams ship wi
 **💻 Languages**<br>
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
 **🎨 Front End**<br>
