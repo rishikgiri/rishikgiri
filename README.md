@@ -69,6 +69,42 @@ npm install @rkgiri/webhook-guard
 
 ---
 
+## 🧩 Magento 2 Extensions
+
+Fifteen extensions for Magento Open Source and Adobe Commerce 2.4.6 to 2.4.9, built on one shared module, [**RKP Base**](https://github.com/rishikgiri/magento2-rkp-base).
+
+| Extension | What it does |
+|---|---|
+| **Order management** | Invoices, ships, holds or cancels orders by your own rules |
+| **WhatsApp order notifications** | Order, payment, shipping and delivery updates on WhatsApp |
+| **COD verification** | Confirms cash on delivery orders with a one-time code |
+| **Product import and export** | CSV, XML, JSON or a web address, with your own field mapping |
+| **Multi-warehouse inventory sync** | Stock of every warehouse from its own file or API |
+| **Magento SEO automation** | Meta templates, schema.org data and redirects for 404 pages |
+| **AI product descriptions** | Writes and translates in bulk with Claude, with your approval |
+| **Checkout manager** | Your own checkout fields, with validation and rules |
+| **Abandoned cart recovery** | Reminders by email and WhatsApp, and what you won back |
+| **GST invoices** | CGST, SGST and IGST, and e-invoices for the government portal |
+| **Returns management** | From the customer's request to the refund |
+| **ERP connector** | Orders and customers out, products and stock in, over REST |
+| **Customer group pricing** | Special prices with quantity breaks and dates |
+| **Product feeds** | Google Shopping, Meta and other marketplaces |
+| **Admin activity log** | Who changed what in the admin, with alerts |
+
+These are commercial, so their code is private. [Message me on LinkedIn](https://www.linkedin.com/in/rishikeshkumargiri/) if you want to see one or use it in your store.
+
+---
+
+## 🧪 Also Building
+
+- 📦 **15 npm packages for Node.js:** environment checks, OpenAPI diffs, log cleaning, migration checks, health checks, idempotency, queue monitoring, rate limits, audit logs, cache sync, AI cost limits, MCP server tests, AI output checks, prompt versions and agent logs
+- 🧭 **15 Chrome extensions:** SEO, security headers, redirects, page speed, broken links, JSON, API requests, technology detection, and AI helpers for reading, writing and shopping
+- 📝 **WordPress plugins:** security audit, SEO, backups with a real restore test, uptime, broken links, image optimization, database cleaning, spam protection and an activity log
+
+They're built and tested, and will be released here one after another.
+
+---
+
 <div align="center">
 
 ## 🛠️ Tech Stack
