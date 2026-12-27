@@ -67,6 +67,45 @@ Secure webhook signature verification for Node.js. Integrations are only as trus
 npm install @rkgiri/webhook-guard
 ```
 
+#### 📦 15 npm packages for Node.js
+Small packages that each solve one problem, with TypeScript types and an MIT license. They need Node.js 22.12 or newer.
+
+**Safer apps and releases**
+
+| Package | What it does | GitHub |
+|---|---|---|
+| [**env-doctor**](https://www.npmjs.com/package/@rkgiri/env-doctor) | Finds missing, wrong and risky environment variables before your app starts | [Code](https://github.com/rishikgiri/env-doctor) |
+| [**node-healthcheck**](https://www.npmjs.com/package/@rkgiri/node-healthcheck) | Health and readiness checks for Node.js, with memory, CPU and event loop delay | Soon |
+| [**api-diff**](https://www.npmjs.com/package/@rkgiri/api-diff) | Compares two OpenAPI files and tells you what breaks for the people who use your API | [Code](https://github.com/rishikgiri/api-diff) |
+| [**db-migration-guard**](https://www.npmjs.com/package/@rkgiri/db-migration-guard) | Finds SQL migrations that lose data, lock tables or break the running app | [Code](https://github.com/rishikgiri/db-migration-guard) |
+| [**log-sanitizer**](https://www.npmjs.com/package/@rkgiri/log-sanitizer) | Removes passwords, keys, tokens, card numbers and email addresses from your logs | [Code](https://github.com/rishikgiri/log-sanitizer) |
+
+**APIs, queues and data**
+
+| Package | What it does | GitHub |
+|---|---|---|
+| [**idempotency-kit**](https://www.npmjs.com/package/@rkgiri/idempotency-kit) | Stops double payments and double orders when a request arrives twice | [Code](https://github.com/rishikgiri/idempotency-kit) |
+| [**rate-limit-plus**](https://www.npmjs.com/package/@rkgiri/rate-limit-plus) | Rate limiting for Node.js that stays exact across many servers | Soon |
+| [**queue-watch**](https://www.npmjs.com/package/@rkgiri/queue-watch) | Watches BullMQ queues and tells you when jobs fail, wait too long or have no worker | Soon |
+| [**cache-sync**](https://www.npmjs.com/package/@rkgiri/cache-sync) | A fast cache in memory that is cleared on all servers at the same time | [Code](https://github.com/rishikgiri/cache-sync) |
+| [**audit-log-kit**](https://www.npmjs.com/package/@rkgiri/audit-log-kit) | An audit trail for your app that shows if someone changed it | [Code](https://github.com/rishikgiri/audit-log-kit) |
+
+**AI apps**
+
+| Package | What it does | GitHub |
+|---|---|---|
+| [**ai-cost-guard**](https://www.npmjs.com/package/@rkgiri/ai-cost-guard) | Budgets for AI requests: stops a request before it costs too much | [Code](https://github.com/rishikgiri/ai-cost-guard) |
+| [**ai-output-validator**](https://www.npmjs.com/package/@rkgiri/ai-output-validator) | Makes sure that an AI's JSON has the form your app expects | [Code](https://github.com/rishikgiri/ai-output-validator) |
+| [**prompt-versioner**](https://www.npmjs.com/package/@rkgiri/prompt-versioner) | Keeps versions of your AI prompts, shows what changed and which one works best | Soon |
+| [**agent-observer**](https://www.npmjs.com/package/@rkgiri/agent-observer) | Shows what your AI agent did: tools, steps, errors, time and tokens | [Code](https://github.com/rishikgiri/agent-observer) |
+| [**mcp-testkit**](https://www.npmjs.com/package/@rkgiri/mcp-testkit) | Tests MCP servers: tools, schemas, answers and errors | Soon |
+
+```sh
+npm install @rkgiri/env-doctor
+```
+
+See them all on [npm](https://www.npmjs.com/~rkgiri).
+
 ---
 
 ## 🧩 Magento 2 Extensions
@@ -97,7 +136,6 @@ These are commercial, so their code is private. [Message me on LinkedIn](https:/
 
 ## 🧪 Also Building
 
-- 📦 **15 npm packages for Node.js:** environment checks, OpenAPI diffs, log cleaning, migration checks, health checks, idempotency, queue monitoring, rate limits, audit logs, cache sync, AI cost limits, MCP server tests, AI output checks, prompt versions and agent logs
 - 🧭 **15 Chrome extensions:** SEO, security headers, redirects, page speed, broken links, JSON, API requests, technology detection, and AI helpers for reading, writing and shopping
 - 📝 **WordPress plugins:** security audit, SEO, backups with a real restore test, uptime, broken links, image optimization, database cleaning, spam protection and an activity log
 
